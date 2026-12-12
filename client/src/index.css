@@ -1,6 +1,51 @@
-body { font-family: system-ui, sans-serif; margin: 0; }
-main { max-width: 32rem; margin: 0 auto; padding: 1rem; }
-form, li { display: flex; gap: 0.5rem; }
-form input, li label { flex: 1; }
-ul { list-style: none; padding: 0; }
-li { padding: 0.5rem 0; }
+:root {
+  font-family: Inter, "Noto Sans Thai", "Leelawadee UI", system-ui, sans-serif;
+  color: #ffffff;
+  background: #0a0a0a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --canvas: #0a0a0a;
+  --sidebar: #111211;
+  --surface: #181a18;
+  --surface-2: #202320;
+  --surface-hover: #252925;
+  --input: #111311;
+  --table-head: #141614;
+  --border: #303430;
+  --border-strong: #414958;
+  --text: #ffffff;
+  --muted: #a8aea8;
+  --accent: #667d68;
+  --accent-hover: #596f5b;
+  --accent-soft: rgba(102, 125, 104, .16);
+  --danger: #ff7272;
+  --danger-bg: rgba(255,114,114,.11);
+  --danger-border: rgba(255,114,114,.28);
+}
+
+:root[data-theme="light"] {
+  color: #1a1c1a;
+  background: #f5f6f3;
+  --canvas: #f5f6f3;
+  --sidebar: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f6f3;
+  --surface-hover: #eceee9;
+  --input: #ffffff;
+  --table-head: #f7f7f8;
+  --border: #d9dce1;
+  --border-strong: #414958;
+  --text: #1a1c1a;
+  --muted: #687068;
+  --accent: #667d68;
+  --accent-hover: #596f5b;
+  --accent-soft: rgba(102,125,104,.14);
+  --danger: #c83340;
+  --danger-bg: rgba(200,51,64,.08);
+  --danger-border: rgba(200,51,64,.22);
+}
+
+html, body, #root { min-height: 100%; }
+body { margin: 0; min-width: 320px; background: var(--canvas); }
+button, input, textarea, select { font-family: inherit; }
+::selection { background: var(--accent); color: #fff; }
