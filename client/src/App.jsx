@@ -443,9 +443,9 @@ export default function App() {
 
         <section className="case-detail panel">
           {caseMode === 'edit' ? (
-            <CaseEditor />
+            CaseEditor()
           ) : selectedCase ? (
-            <CaseViewer />
+            CaseViewer()
           ) : (
             <div className="empty-detail"><Icon name="car"/><h2>เลือกเคสซ่อม</h2><p>เลือกจากรายการด้านซ้ายเพื่อดูรายละเอียด หรือสร้างเคสใหม่</p></div>
           )}
@@ -595,7 +595,7 @@ export default function App() {
   }
 
   if (authLoading) return <div className="auth-loading">กำลังโหลด Pit.Stop...</div>;
-  if (!currentUser) return <AuthPage />;
+  if (!currentUser) return AuthPage();
 
   return (
     <div className="app-shell">
